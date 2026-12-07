@@ -7,6 +7,12 @@ Your job is to turn this starter project into your own application by modifying 
 
 ---
 
+App Name: Achievement tracker
+Description: Add key achievements so you can delete them once obtained
+Addition: I added a description field to the name of the achievement
+Known issues: The description only states undefined instead of what the user inputs
+URL
+
 ## What's in This Project
 
 ```text
